@@ -1,0 +1,26 @@
+{
+  "name": "attendance-api",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --env-file=.env run src/main.ts",
+    "migrate": "bun --env-file=.env run src/core/migrate.ts",
+    "start": "bun --env-file=.env run src/main.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/pg": "^8.20.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.2.0",
+    "@fastify/helmet": "^13.0.2",
+    "effect": "^3.21.2",
+    "fastify": "^5.8.5",
+    "pg": "^8.20.0",
+    "pino-pretty": "^13.1.3"
+  }
+}
